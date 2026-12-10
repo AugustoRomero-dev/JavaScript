@@ -26,10 +26,10 @@ const conta01 = new Conta(11, 22, 10)
 
 
 function CC(agencia, conta, saldo, limte){
-    Conta.call(this, agencia, conta, saldo)
+    Conta.call(this, agencia, conta, saldo)// herda os dados
     this.limte = limte
 }
-CC.prototype = Object.create(Conta.prototype)
+CC.prototype = Object.create(Conta.prototype)//herda os metodos
 CC.prototype.constructor = CC
 
 CC.prototype.sacar = function(valor){
